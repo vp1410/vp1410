@@ -105,6 +105,6 @@ I am currently focused on:
 
 ## Connect
 
-- [Portfolio](YOUR_PORTFOLIO_URL)
-- [LinkedIn](https://www.linkedin.com/in/vivek-panchal/)
+- [Portfolio](https://vp1410.github.io/vivek-portfolio/)
+- [LinkedIn](www.linkedin.com/in/vivek-panchal-)
 - [GitHub](https://github.com/vp1410)
